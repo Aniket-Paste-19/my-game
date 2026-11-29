@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #87ceeb;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  display: block;
+  z-index: 0;
+}
+
+#gameUI {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  color: white;
+  text-shadow: 2px 2px 4px #000;
+  pointer-events: none;
+}
+
+h1 {
+  color: #ffd700;
+  font-size: 35px;
+  letter-spacing: 4px;
+}
+
+.stats {
+  display: flex;
+  gap: 25px;
+  margin-top: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+#crosshair {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  display: block;
+  color: white;
+  font-size: 42px;
+  font-weight: bold;
+  line-height: 1;
+  text-shadow: 0 0 4px black, 0 0 8px black;
+  pointer-events: none;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #ff9800;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+#gameOver {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 30;
+  min-width: 280px;
+  padding: 35px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.88);
+  color: white;
+  text-align: center;
+}
+
+#gameOver h2 {
+  color: #ffd700;
+  font-size: 32px;
+}
+
+#gameOver p {
+  margin-top: 15px;
+  font-size: 22px;
+}
